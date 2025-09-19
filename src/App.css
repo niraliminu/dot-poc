@@ -1,0 +1,234 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+  font-family: "Roboto" !important;
+}
+.searchBar{
+  background-color: #ccc;
+  border-radius: 10px;
+  max-width: 900px;
+  padding: 50px;
+}
+.searchbarInnner{
+  background-color: #fff; 
+  border-radius: 15px;
+  max-width: 600px;
+  margin: 0px auto 0 auto;
+}
+.inputSearch{
+    position: absolute;
+    font-size: 20px;
+    left: 9px;
+    top: 7px;
+    color: #999;
+}
+.searchwrapper input:focus{           
+  box-shadow: none;
+  border-color: #59606c;
+}
+.searchwrapper .searchform{
+  position: relative;
+  margin-top:15px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+.searchwrapper .searchform input{
+  padding-left: 45px;
+  font-weight: 500;
+  border:none;
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+.searchwrapper .searchform .form-control::placeholder {
+  color: #59606c;           
+  opacity: 0.3;  
+  font-weight: 400;
+  font-size: 20px;         
+}
+.searchwrapper .searchform svg{
+  position: absolute;    
+  top: 12px;
+  left: 15px;
+}
+.searchwrapper .searchform .bi{
+  fill: #59606c;
+  opacity: 0.8;
+}
+.searchList{
+  width: 100%;
+  border-bottom: 2px solid rgba(89, 96, 108, 0.3);
+  padding-left: 30px;
+  padding-right: 30px;  
+}
+.searchList li{
+  position: relative;
+  display: flex;  
+  font-size: 16px;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 6px;
+}
+.searchList .visibleList li span{
+    width: 18px;
+    height: 18px;
+    background-color: #eee;
+    color: #999;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    margin-left: 5px;
+}
+.searchResult{
+ border-bottom: 1px solid #ccc;
+  width: 100%;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+}
+.searchList .settings{
+  padding-right: 15px;
+}
+.filter-border{
+   border-bottom: 1px solid #ccc;   
+}
+.filterOption{
+  position: absolute;
+  background-color: #fff;
+  right: 0;
+  padding: 15px 10px;
+  top:35px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12), 
+              0 2px 4px rgba(0, 0, 0, 0.08);
+  min-width: 200px;
+  border-radius: 10px;
+  z-index: 99;
+}
+.filterOption li{
+  padding: 0;
+  text-align: left;
+  justify-content: left;
+  top:0
+}
+.filterOption i{
+  color:#999;
+  font-size: 20px;
+}
+.filterOption .iconImg{
+  min-width: 20px;
+  width: 18px;
+  height: 18px;
+}
+.filterOption li span{  
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  font-size: 18px;  
+}
+.searchResultWrapper{
+  padding:0px 40px;
+  margin-bottom: 50px;
+  padding-bottom: 20px;
+  margin-top: 20px;
+}
+.searchResultLists{ 
+  border-bottom:1px solid rgba(89, 96, 108, 0.1);
+  padding-left: 0;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  cursor: pointer;
+}
+ .activeBorder{
+  border-bottom: 1px solid #59606c;
+  font-weight: 600;
+ }
+.userIcon img{
+  max-width: 40px;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 5px;  
+}
+.memberName{
+  margin-bottom: 0px;
+  font-size: 16px;
+}
+.status{
+  padding-bottom: 0;
+  margin-bottom: 0;
+  font-size: 14px;
+  margin-top: 2px;
+  color: #59606c;
+  opacity: 0.6;
+}
+.filterOption .form-check-input:checked{
+  background-color: #333;
+  border-color: #59606c;
+  width: 25px;
+}
+.filterOption .form-switch .form-check-input{
+  width: 25px;
+}
+
+.searchResultLists:hover{
+  background-color: #f2f2f2;
+}
+.searchResultLists:hover .listOptions{
+  visibility: visible;
+  cursor: pointer;
+}
+.listOptions{
+  visibility: hidden;
+  cursor: pointer;
+}
+.tooltip-box{
+  bottom:120%;
+  left:50%;
+  font-size: 12px;
+  color:#000;
+  white-space: nowrap;
+}
+.tooltipNewTab{
+  font-size: 14px;
+  color:#59606c;
+  margin-left:3px
+}
+.clearSearch{
+  position: absolute;
+  right: 35px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-Size: 15px;
+  color: #000;
+  cursor: pointer;
+  font-weight: 700;
+  text-decoration: underline;
+}
+.new-tab{
+ font-size: 20px;
+ margin-left: 8px;
+}
+.searchResult{
+  background-color: #fff;
+}
+.skeleton-line {
+  height: 12px;
+  background: linear-gradient(90deg, #e0e0e0 25%, #f0f0f0 50%, #e0e0e0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 4px;
+}
+.setingsAnimation{
+  transition: transform 0.5s linear !important;
+  cursor: pointer;
+}
+.setingsAnimation:hover {
+  transform: rotate(180deg) !important;
+}
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}

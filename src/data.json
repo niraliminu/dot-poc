@@ -1,0 +1,8 @@
+[
+  { "id": 1, "Name": "Della", "status": "Active Now" , "userImage" : "/user.jpg" },
+  { "id": 2, "Name": "John", "status": "InActive", "userImage" : "/user.jpg"},
+  { "id": 3, "Name": "Jesica", "status": "Active Now", "userImage" : "/userFemale.jpg" },
+  { "id": 4, "title": "Jane Smith", "status": "InActive", "userImage" : "/user.jpg"},
+  { "id": 5, "Name": "Louis", "status": "Active Now" , "userImage" : "/user.jpg"},
+  { "id": 6, "Name": "Harry", "status": "InActive", "userImage" : "/user.png" }
+]
